@@ -3,7 +3,7 @@
   "slug": "killergrowth",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-04T15:28:11.853Z",
+  "generatedAt": "2026-12-05T15:58:43.562Z",
   "overview": {
     "sessions": 8,
     "sessionsDelta": 0,
@@ -161,8 +161,8 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 247.75,
-        "adClicks": 1414,
+        "adSpend": 314.35,
+        "adClicks": 1852,
         "adLeads": 0
       }
     ],
@@ -259,8 +259,8 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 18,
-        "engagements": 77
+        "reach": 24,
+        "engagements": 114
       }
     ],
     "reachByWeek": [],
@@ -365,11 +365,11 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 247.75,
-        "adClicks": 1414,
+        "adSpend": 314.35,
+        "adClicks": 1852,
         "adLeads": 0,
-        "adImpressions": 29246,
-        "adReach": 18
+        "adImpressions": 38006,
+        "adReach": 24
       }
     ],
     "metrics": null,
@@ -645,18 +645,18 @@
         "pageviews": 220
       },
       {
-        "month": "Nov 2026",
-        "date": "2026-11",
-        "visits": 128,
-        "uniques": 128,
-        "pageviews": 174
-      },
-      {
         "month": "Aug 2026",
         "date": "2026-08",
         "visits": 370,
         "uniques": 370,
         "pageviews": 943
+      },
+      {
+        "month": "Nov 2026",
+        "date": "2026-11",
+        "visits": 128,
+        "uniques": 128,
+        "pageviews": 174
       }
     ],
     "topPages": [
@@ -721,34 +721,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 98,
+        "performance": 96,
         "accessibility": 91,
         "bestPractices": 100,
         "seo": 100
       },
       "desktop": {
-        "performance": 77,
+        "performance": 74,
         "accessibility": 91,
         "bestPractices": 100,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-08-27",
-        "mobile": {
-          "performance": 67,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 70,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-08-28",
         "mobile": {
@@ -2048,18 +2033,23 @@
           "bestPractices": 100,
           "seo": 100
         }
+      },
+      {
+        "date": "2026-12-05",
+        "mobile": {
+          "performance": 96,
+          "accessibility": 91,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 74,
+          "accessibility": 91,
+          "bestPractices": 100,
+          "seo": 100
+        }
       }
     ]
   },
-  "workLog": [
-    {
-      "id": "11515942791",
-      "title": "Build KG Outbound Calendar LP",
-      "status": "Done",
-      "date": "2026-06-08",
-      "owner": "Corrie Ferrell",
-      "group": "Completed",
-      "source": "monday"
-    }
-  ]
+  "workLog": []
 }

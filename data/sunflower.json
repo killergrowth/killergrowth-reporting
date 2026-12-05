@@ -3,7 +3,7 @@
   "slug": "sunflower",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-04T15:28:55.798Z",
+  "generatedAt": "2026-12-05T15:59:29.135Z",
   "overview": {
     "sessions": 1570,
     "sessionsDelta": 0,
@@ -11,12 +11,12 @@
     "leadsDelta": null,
     "rankingsTop10": 23,
     "rankingsDelta": null,
-    "gbpViews": 4088,
+    "gbpViews": 4109,
     "gbpViewsDelta": null,
-    "adSpend": 240.42,
-    "adImpressions": 7047,
+    "adSpend": 438.56,
+    "adImpressions": 8527,
     "adBudget": null,
-    "costPerLead": 12.02,
+    "costPerLead": 20.88,
     "costPerLeadDelta": null,
     "socialReach": 227,
     "socialReachDelta": null,
@@ -396,7 +396,7 @@
         }
       },
       "gbpCalls": 244,
-      "gbpWebsiteClicks": 178,
+      "gbpWebsiteClicks": 179,
       "gbpDirections": 248
     }
   },
@@ -432,46 +432,46 @@
       },
       {
         "month": "Dec 2026 (MTD)",
-        "adSpend": 240.42,
-        "adClicks": 106,
-        "adLeads": 5,
-        "adImpressions": 7047
+        "adSpend": 438.56,
+        "adClicks": 137,
+        "adLeads": 6,
+        "adImpressions": 8527
       }
     ],
     "spendByWeek": [],
     "campaigns": [
       {
         "name": "LocalServicesCampaign:SystemGenerated:0005d4e425019745",
-        "spend": 100.5,
-        "clicks": 9,
-        "leads": 2,
-        "impressions": 108
+        "spend": 181.98,
+        "clicks": 10,
+        "leads": 3,
+        "impressions": 120
       },
       {
         "name": "KG | New - Plumbing",
-        "spend": 90.49,
-        "clicks": 41,
+        "spend": 162.1,
+        "clicks": 51,
         "leads": 0,
-        "impressions": 3814
+        "impressions": 4401
       },
       {
         "name": "KG | 2025 | Plumber Near You",
-        "spend": 31.41,
-        "clicks": 27,
+        "spend": 49.16,
+        "clicks": 38,
         "leads": 3,
-        "impressions": 612
+        "impressions": 691
       },
       {
         "name": "KG | 2025 | Butler County | PMax | RL 9/11/25",
-        "spend": 18.02,
-        "clicks": 29,
+        "spend": 45.33,
+        "clicks": 38,
         "leads": 0,
-        "impressions": 2513
+        "impressions": 3315
       }
     ],
-    "phoneCalls": 6,
-    "allConversions": 20,
-    "costPerLead": 80.14
+    "phoneCalls": 10,
+    "allConversions": 21,
+    "costPerLead": 109.64
   },
   "localFalcon": {
     "lastScanDate": "6/7/2026 9:11 AM",
@@ -581,11 +581,11 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 4088,
+    "totalViews": 4109,
     "calls": 244,
     "callsDelta": null,
     "directions": 248,
-    "websiteClicks": 178,
+    "websiteClicks": 179,
     "directionsDelta": null,
     "viewsOverTime": [
       {
@@ -1664,11 +1664,11 @@
         "views": 19,
         "calls": 0,
         "directions": 2,
-        "websiteClicks": 0
+        "websiteClicks": 1
       },
       {
         "date": "2026-12-02",
-        "views": 0,
+        "views": 21,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
@@ -1682,6 +1682,13 @@
       },
       {
         "date": "2026-12-04",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-05",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -1753,8 +1760,8 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 9,
-        "engagements": 3
+        "reach": 10,
+        "engagements": 15
       }
     ],
     "reachByWeek": [],
@@ -1863,7 +1870,7 @@
         "adClicks": null,
         "adLeads": null,
         "adImpressions": null,
-        "adReach": 9
+        "adReach": 10
       }
     ],
     "metrics": null,
@@ -2296,28 +2303,13 @@
         "seo": 92
       },
       "desktop": {
-        "performance": 62,
+        "performance": 66,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-07-17",
-        "mobile": {
-          "performance": 56,
-          "accessibility": 75,
-          "bestPractices": 96,
-          "seo": 85
-        },
-        "desktop": {
-          "performance": 60,
-          "accessibility": 77,
-          "bestPractices": 96,
-          "seo": 85
-        }
-      },
       {
         "date": "2026-07-18",
         "mobile": {
@@ -3623,6 +3615,21 @@
         },
         "desktop": {
           "performance": 62,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        }
+      },
+      {
+        "date": "2026-12-05",
+        "mobile": {
+          "performance": 61,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 66,
           "accessibility": 93,
           "bestPractices": 100,
           "seo": 92
