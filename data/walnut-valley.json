@@ -3,7 +3,7 @@
   "slug": "walnut-valley",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-06T16:02:22.394Z",
+  "generatedAt": "2026-12-07T20:20:39.552Z",
   "overview": {
     "sessions": null,
     "sessionsDelta": null,
@@ -355,18 +355,18 @@
         "pageviews": 1793
       },
       {
-        "month": "Aug 2026",
-        "date": "2026-08",
-        "visits": 7,
-        "uniques": 7,
-        "pageviews": 10
-      },
-      {
         "month": "Nov 2026",
         "date": "2026-11",
         "visits": 2809,
         "uniques": 2809,
         "pageviews": 3769
+      },
+      {
+        "month": "Aug 2026",
+        "date": "2026-08",
+        "visits": 7,
+        "uniques": 7,
+        "pageviews": 10
       }
     ],
     "topPages": [
@@ -603,34 +603,19 @@
     ],
     "psiScores": {
       "mobile": {
-        "performance": 65,
+        "performance": 56,
         "accessibility": 82,
         "bestPractices": 100,
         "seo": 100
       },
       "desktop": {
-        "performance": 72,
+        "performance": 54,
         "accessibility": 91,
         "bestPractices": 100,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-08-29",
-        "mobile": {
-          "performance": 69,
-          "accessibility": 82,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 71,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-08-30",
         "mobile": {
@@ -1916,6 +1901,21 @@
         },
         "desktop": {
           "performance": 72,
+          "accessibility": 91,
+          "bestPractices": 100,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "mobile": {
+          "performance": 56,
+          "accessibility": 82,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 54,
           "accessibility": 91,
           "bestPractices": 100,
           "seo": 100

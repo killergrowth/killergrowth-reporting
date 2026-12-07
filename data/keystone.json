@@ -3,7 +3,7 @@
   "slug": "keystone",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-06T16:06:53.134Z",
+  "generatedAt": "2026-12-07T20:25:39.412Z",
   "overview": {
     "sessions": 239,
     "sessionsDelta": 0,
@@ -11,7 +11,7 @@
     "leadsDelta": null,
     "rankingsTop10": 0,
     "rankingsDelta": null,
-    "gbpViews": 1635,
+    "gbpViews": 1693,
     "gbpViewsDelta": null,
     "adSpend": null,
     "adImpressions": null,
@@ -751,7 +751,7 @@
       },
       "gbpCalls": 5,
       "gbpWebsiteClicks": 33,
-      "gbpDirections": 234
+      "gbpDirections": 238
     }
   },
   "ads": {
@@ -887,10 +887,10 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 1635,
+    "totalViews": 1693,
     "calls": 5,
     "callsDelta": null,
-    "directions": 234,
+    "directions": 238,
     "websiteClicks": 33,
     "directionsDelta": null,
     "viewsOverTime": [
@@ -1988,20 +1988,27 @@
       },
       {
         "date": "2026-12-04",
-        "views": 0,
+        "views": 12,
         "calls": 0,
-        "directions": 0,
+        "directions": 4,
         "websiteClicks": 0
       },
       {
         "date": "2026-12-05",
-        "views": 0,
+        "views": 46,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
       },
       {
         "date": "2026-12-06",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-07",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -2204,34 +2211,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 57,
+        "performance": 54,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       },
       "desktop": {
-        "performance": 92,
+        "performance": 87,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-07-18",
-        "mobile": {
-          "performance": 62,
-          "accessibility": 90,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 73,
-          "accessibility": 90,
-          "bestPractices": 96,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-07-19",
         "mobile": {
@@ -3542,6 +3534,21 @@
         },
         "desktop": {
           "performance": 92,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "mobile": {
+          "performance": 54,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 87,
           "accessibility": 93,
           "bestPractices": 100,
           "seo": 92

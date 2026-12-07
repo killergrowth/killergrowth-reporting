@@ -3,7 +3,7 @@
   "slug": "cogans-woodshop",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-06T16:04:33.547Z",
+  "generatedAt": "2026-12-07T20:23:13.218Z",
   "overview": {
     "sessions": null,
     "sessionsDelta": null,
@@ -204,13 +204,6 @@
         "pageviews": 28
       },
       {
-        "month": "Oct 2026",
-        "date": "2026-10",
-        "visits": 10,
-        "uniques": 10,
-        "pageviews": 19
-      },
-      {
         "month": "Aug 2026",
         "date": "2026-08",
         "visits": 32,
@@ -223,6 +216,13 @@
         "visits": 22,
         "uniques": 22,
         "pageviews": 38
+      },
+      {
+        "month": "Oct 2026",
+        "date": "2026-10",
+        "visits": 10,
+        "uniques": 10,
+        "pageviews": 19
       }
     ],
     "topPages": [
@@ -449,7 +449,7 @@
     ],
     "psiScores": {
       "mobile": {
-        "performance": 73,
+        "performance": 70,
         "accessibility": 92,
         "bestPractices": 96,
         "seo": 100
@@ -462,21 +462,6 @@
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-08-29",
-        "mobile": {
-          "performance": 71,
-          "accessibility": 92,
-          "bestPractices": 92,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 93,
-          "accessibility": 80,
-          "bestPractices": 92,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-08-30",
         "mobile": {
@@ -1771,6 +1756,21 @@
         "date": "2026-12-06",
         "mobile": {
           "performance": 73,
+          "accessibility": 92,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 93,
+          "accessibility": 80,
+          "bestPractices": 96,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "mobile": {
+          "performance": 70,
           "accessibility": 92,
           "bestPractices": 96,
           "seo": 100
