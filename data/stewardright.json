@@ -3,7 +3,7 @@
   "slug": "stewardright",
   "logoPath": "../images/clients/stewardright-logo.jpg",
   "period": "November 2026",
-  "generatedAt": "2026-12-08T19:10:25.445Z",
+  "generatedAt": "2026-12-09T21:52:25.349Z",
   "overview": {
     "sessions": 391,
     "sessionsDelta": 0,
@@ -11,7 +11,7 @@
     "leadsDelta": null,
     "rankingsTop10": null,
     "rankingsDelta": null,
-    "gbpViews": 2554,
+    "gbpViews": 2567,
     "gbpViewsDelta": null,
     "adSpend": 607.79,
     "adImpressions": 25624,
@@ -154,7 +154,7 @@
       },
       "gbpCalls": 13,
       "gbpWebsiteClicks": 102,
-      "gbpDirections": 235,
+      "gbpDirections": 236,
       "formSubmissionsMonthly": [
         {
           "month": "Jul 2026",
@@ -237,8 +237,8 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 149.67,
-        "adClicks": 645,
+        "adSpend": 167.69,
+        "adClicks": 725,
         "adLeads": 0
       }
     ],
@@ -263,10 +263,10 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 2554,
+    "totalViews": 2567,
     "calls": 13,
     "callsDelta": null,
-    "directions": 235,
+    "directions": 236,
     "websiteClicks": 102,
     "directionsDelta": null,
     "viewsOverTime": [
@@ -1378,20 +1378,27 @@
       },
       {
         "date": "2026-12-06",
-        "views": 0,
+        "views": 7,
         "calls": 0,
-        "directions": 0,
+        "directions": 1,
         "websiteClicks": 0
       },
       {
         "date": "2026-12-07",
-        "views": 0,
+        "views": 6,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
       },
       {
         "date": "2026-12-08",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-09",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -1463,8 +1470,8 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 19,
-        "engagements": 224
+        "reach": 26,
+        "engagements": 254
       }
     ],
     "reachByWeek": [],
@@ -1569,11 +1576,11 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 149.67,
-        "adClicks": 645,
+        "adSpend": 167.69,
+        "adClicks": 725,
         "adLeads": 0,
-        "adImpressions": 10703,
-        "adReach": 19
+        "adImpressions": 11731,
+        "adReach": 26
       }
     ],
     "metrics": null,
@@ -1859,34 +1866,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 96,
+        "performance": 95,
         "accessibility": 90,
         "bestPractices": 92,
         "seo": 100
       },
       "desktop": {
-        "performance": 100,
+        "performance": 99,
         "accessibility": 90,
         "bestPractices": 92,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-08-22",
-        "mobile": {
-          "performance": 62,
-          "accessibility": 89,
-          "bestPractices": 92,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 77,
-          "accessibility": 90,
-          "bestPractices": 92,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-08-23",
         "mobile": {
@@ -3211,10 +3203,34 @@
           "bestPractices": 92,
           "seo": 100
         }
+      },
+      {
+        "date": "2026-12-09",
+        "mobile": {
+          "performance": 95,
+          "accessibility": 90,
+          "bestPractices": 92,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 99,
+          "accessibility": 90,
+          "bestPractices": 92,
+          "seo": 100
+        }
       }
     ]
   },
   "workLog": [
+    {
+      "id": "13293955070",
+      "title": "Add pdf as blog post for StewardRight",
+      "status": "Done",
+      "date": "2026-12-09",
+      "owner": "Tyler Brickley",
+      "group": "Completed",
+      "source": "monday"
+    },
     {
       "id": "13483645282",
       "title": "Update offers.stewardright.com DNS",

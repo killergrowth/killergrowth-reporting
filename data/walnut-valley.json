@@ -3,7 +3,7 @@
   "slug": "walnut-valley",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-08T19:12:40.455Z",
+  "generatedAt": "2026-12-09T21:53:47.700Z",
   "overview": {
     "sessions": null,
     "sessionsDelta": null,
@@ -348,6 +348,13 @@
         "pageviews": 1437
       },
       {
+        "month": "Aug 2026",
+        "date": "2026-08",
+        "visits": 7,
+        "uniques": 7,
+        "pageviews": 10
+      },
+      {
         "month": "Oct 2026",
         "date": "2026-10",
         "visits": 1347,
@@ -360,13 +367,6 @@
         "visits": 2809,
         "uniques": 2809,
         "pageviews": 3769
-      },
-      {
-        "month": "Aug 2026",
-        "date": "2026-08",
-        "visits": 7,
-        "uniques": 7,
-        "pageviews": 10
       }
     ],
     "topPages": [
@@ -604,33 +604,18 @@
     "psiScores": {
       "mobile": {
         "performance": 72,
-        "accessibility": 82,
+        "accessibility": 95,
         "bestPractices": 100,
         "seo": 100
       },
       "desktop": {
-        "performance": 80,
-        "accessibility": 91,
+        "performance": 84,
+        "accessibility": 95,
         "bestPractices": 100,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-08-31",
-        "mobile": {
-          "performance": 68,
-          "accessibility": 82,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 55,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-09-01",
         "mobile": null,
@@ -1917,6 +1902,21 @@
         "desktop": {
           "performance": 80,
           "accessibility": 91,
+          "bestPractices": 100,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "mobile": {
+          "performance": 72,
+          "accessibility": 95,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 84,
+          "accessibility": 95,
           "bestPractices": 100,
           "seo": 100
         }
