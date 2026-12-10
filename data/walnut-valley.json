@@ -3,7 +3,7 @@
   "slug": "walnut-valley",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-09T21:53:47.700Z",
+  "generatedAt": "2026-12-10T23:39:58.998Z",
   "overview": {
     "sessions": null,
     "sessionsDelta": null,
@@ -348,18 +348,18 @@
         "pageviews": 1437
       },
       {
-        "month": "Aug 2026",
-        "date": "2026-08",
-        "visits": 7,
-        "uniques": 7,
-        "pageviews": 10
-      },
-      {
         "month": "Oct 2026",
         "date": "2026-10",
         "visits": 1347,
         "uniques": 1347,
         "pageviews": 1793
+      },
+      {
+        "month": "Aug 2026",
+        "date": "2026-08",
+        "visits": 7,
+        "uniques": 7,
+        "pageviews": 10
       },
       {
         "month": "Nov 2026",
@@ -603,24 +603,19 @@
     ],
     "psiScores": {
       "mobile": {
-        "performance": 72,
-        "accessibility": 95,
+        "performance": 94,
+        "accessibility": 100,
         "bestPractices": 100,
         "seo": 100
       },
       "desktop": {
-        "performance": 84,
-        "accessibility": 95,
+        "performance": 99,
+        "accessibility": 100,
         "bestPractices": 100,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-01",
-        "mobile": null,
-        "desktop": null
-      },
       {
         "date": "2026-09-02",
         "mobile": {
@@ -1917,6 +1912,21 @@
         "desktop": {
           "performance": 84,
           "accessibility": 95,
+          "bestPractices": 100,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "mobile": {
+          "performance": 94,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 99,
+          "accessibility": 100,
           "bestPractices": 100,
           "seo": 100
         }
