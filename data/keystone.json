@@ -3,7 +3,7 @@
   "slug": "keystone",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-15T03:01:51.719Z",
+  "generatedAt": "2026-12-16T02:47:23.837Z",
   "overview": {
     "sessions": 239,
     "sessionsDelta": 0,
@@ -11,7 +11,7 @@
     "leadsDelta": null,
     "rankingsTop10": 0,
     "rankingsDelta": null,
-    "gbpViews": 1749,
+    "gbpViews": 1760,
     "gbpViewsDelta": null,
     "adSpend": null,
     "adImpressions": null,
@@ -751,7 +751,7 @@
       },
       "gbpCalls": 6,
       "gbpWebsiteClicks": 35,
-      "gbpDirections": 238
+      "gbpDirections": 242
     }
   },
   "ads": {
@@ -887,10 +887,10 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 1749,
+    "totalViews": 1760,
     "calls": 6,
     "callsDelta": null,
-    "directions": 238,
+    "directions": 242,
     "websiteClicks": 35,
     "directionsDelta": null,
     "viewsOverTime": [
@@ -2025,33 +2025,33 @@
         "date": "2026-12-09",
         "views": 9,
         "calls": 0,
-        "directions": 0,
+        "directions": 2,
         "websiteClicks": 1
       },
       {
         "date": "2026-12-10",
         "views": 6,
         "calls": 1,
-        "directions": 0,
+        "directions": 1,
         "websiteClicks": 0
       },
       {
         "date": "2026-12-11",
-        "views": 7,
+        "views": 11,
         "calls": 0,
-        "directions": 0,
+        "directions": 1,
         "websiteClicks": 0
       },
       {
         "date": "2026-12-12",
-        "views": 0,
+        "views": 5,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
       },
       {
         "date": "2026-12-13",
-        "views": 0,
+        "views": 2,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
@@ -2065,6 +2065,13 @@
       },
       {
         "date": "2026-12-15",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-16",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -2267,34 +2274,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 78,
+        "performance": 76,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       },
       "desktop": {
-        "performance": 75,
+        "performance": 90,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-07-27",
-        "mobile": {
-          "performance": 61,
-          "accessibility": 90,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 70,
-          "accessibility": 90,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-07-28",
         "mobile": {
@@ -3610,6 +3602,21 @@
         },
         "desktop": {
           "performance": 75,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "mobile": {
+          "performance": 76,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 90,
           "accessibility": 93,
           "bestPractices": 100,
           "seo": 92
