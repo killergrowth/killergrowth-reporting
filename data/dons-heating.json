@@ -3,7 +3,7 @@
   "slug": "dons-heating",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-18T13:29:45.057Z",
+  "generatedAt": "2026-12-19T12:52:01.818Z",
   "overview": {
     "sessions": 792,
     "sessionsDelta": 0,
@@ -11,7 +11,7 @@
     "leadsDelta": null,
     "rankingsTop10": 6,
     "rankingsDelta": null,
-    "gbpViews": 5063,
+    "gbpViews": 5083,
     "gbpViewsDelta": null,
     "adSpend": null,
     "adImpressions": null,
@@ -20,7 +20,7 @@
     "costPerLeadDelta": null,
     "socialReach": 206,
     "socialReachDelta": null,
-    "reviewCount": 311,
+    "reviewCount": 312,
     "avgRating": 4.9
   },
   "seo": {
@@ -521,8 +521,8 @@
           "Direct": 1
         }
       },
-      "gbpCalls": 576,
-      "gbpWebsiteClicks": 208,
+      "gbpCalls": 578,
+      "gbpWebsiteClicks": 209,
       "gbpDirections": 229
     }
   },
@@ -720,11 +720,11 @@
   },
   "gbp": {
     "locationName": "El Dorado",
-    "totalViews": 5063,
-    "calls": 576,
+    "totalViews": 5083,
+    "calls": 578,
     "callsDelta": null,
     "directions": 229,
-    "websiteClicks": 208,
+    "websiteClicks": 209,
     "directionsDelta": null,
     "viewsOverTime": [
       {
@@ -1905,10 +1905,10 @@
       },
       {
         "date": "2026-12-16",
-        "views": 0,
-        "calls": 0,
+        "views": 20,
+        "calls": 2,
         "directions": 0,
-        "websiteClicks": 0
+        "websiteClicks": 1
       },
       {
         "date": "2026-12-17",
@@ -1923,15 +1923,22 @@
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-19",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
       }
     ],
-    "totalReviews": 311,
-    "newThisMonth": 36,
+    "totalReviews": 312,
+    "newThisMonth": 37,
     "avgRating": 4.9
   },
   "gbp2": {
     "locationName": "Emporia",
-    "totalViews": 1063,
+    "totalViews": 1069,
     "calls": 68,
     "directions": 215,
     "websiteClicks": 45,
@@ -3114,7 +3121,7 @@
       },
       {
         "date": "2026-12-16",
-        "views": 0,
+        "views": 6,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
@@ -3132,6 +3139,13 @@
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-19",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
       }
     ],
     "totalReviews": 1,
@@ -3139,8 +3153,8 @@
   },
   "gbp3": {
     "locationName": "Hillsboro",
-    "totalViews": 1314,
-    "calls": 92,
+    "totalViews": 1318,
+    "calls": 93,
     "directions": 220,
     "websiteClicks": 59,
     "viewsOverTime": [
@@ -4322,8 +4336,8 @@
       },
       {
         "date": "2026-12-16",
-        "views": 0,
-        "calls": 0,
+        "views": 4,
+        "calls": 1,
         "directions": 0,
         "websiteClicks": 0
       },
@@ -4336,6 +4350,13 @@
       },
       {
         "date": "2026-12-18",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-19",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -4404,8 +4425,8 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 133,
-        "engagements": 18
+        "reach": 145,
+        "engagements": 19
       }
     ],
     "reachByWeek": [],
@@ -4514,7 +4535,7 @@
         "adClicks": null,
         "adLeads": null,
         "adImpressions": null,
-        "adReach": 133
+        "adReach": 145
       }
     ],
     "metrics": null,
@@ -4805,16 +4826,6 @@
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-09",
-        "mobile": {
-          "performance": 54,
-          "accessibility": 90,
-          "bestPractices": 96,
-          "seo": 92
-        },
-        "desktop": null
-      },
       {
         "date": "2026-09-10",
         "mobile": null,
@@ -6122,6 +6133,21 @@
       },
       {
         "date": "2026-12-18",
+        "mobile": {
+          "performance": 94,
+          "accessibility": 90,
+          "bestPractices": 100,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 100,
+          "accessibility": 90,
+          "bestPractices": 100,
+          "seo": 92
+        }
+      },
+      {
+        "date": "2026-12-19",
         "mobile": {
           "performance": 94,
           "accessibility": 90,
