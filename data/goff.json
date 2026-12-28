@@ -3,7 +3,7 @@
   "slug": "goff",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-27T14:06:24.941Z",
+  "generatedAt": "2026-12-28T17:22:30.736Z",
   "overview": {
     "sessions": 3375,
     "sessionsDelta": 0,
@@ -992,29 +992,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 69,
+        "performance": 67,
         "accessibility": 87,
         "bestPractices": 96,
         "seo": 92
       },
       "desktop": {
-        "performance": 68,
+        "performance": 67,
         "accessibility": 87,
         "bestPractices": 96,
         "seo": 92
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-25",
-        "mobile": {
-          "performance": 46,
-          "accessibility": 81,
-          "bestPractices": 96,
-          "seo": 92
-        },
-        "desktop": null
-      },
       {
         "date": "2026-09-26",
         "mobile": null,
@@ -2339,10 +2329,34 @@
           "bestPractices": 96,
           "seo": 92
         }
+      },
+      {
+        "date": "2026-12-28",
+        "mobile": {
+          "performance": 67,
+          "accessibility": 87,
+          "bestPractices": 96,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 67,
+          "accessibility": 87,
+          "bestPractices": 96,
+          "seo": 92
+        }
       }
     ]
   },
   "workLog": [
+    {
+      "id": "13869132403",
+      "title": "Goff, Paul",
+      "status": "Done",
+      "date": "2026-12-28",
+      "owner": "Tyler Norris",
+      "group": "Completed",
+      "source": "monday"
+    },
     {
       "id": "13809216191",
       "title": "Goff, Paul",

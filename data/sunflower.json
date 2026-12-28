@@ -3,7 +3,7 @@
   "slug": "sunflower",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-27T14:05:08.681Z",
+  "generatedAt": "2026-12-28T17:21:07.813Z",
   "overview": {
     "sessions": 1570,
     "sessionsDelta": 0,
@@ -11,12 +11,12 @@
     "leadsDelta": null,
     "rankingsTop10": 23,
     "rankingsDelta": null,
-    "gbpViews": 4519,
+    "gbpViews": 4526,
     "gbpViewsDelta": null,
-    "adSpend": 2125.41,
-    "adImpressions": 52613,
+    "adSpend": 2220.24,
+    "adImpressions": 53924,
     "adBudget": null,
-    "costPerLead": 36.64,
+    "costPerLead": 37,
     "costPerLeadDelta": null,
     "socialReach": 227,
     "socialReachDelta": null,
@@ -395,7 +395,7 @@
           "Direct": 1
         }
       },
-      "gbpCalls": 284,
+      "gbpCalls": 287,
       "gbpWebsiteClicks": 203,
       "gbpDirections": 281
     }
@@ -432,20 +432,20 @@
       },
       {
         "month": "Dec 2026 (MTD)",
-        "adSpend": 2125.41,
-        "adClicks": 651,
-        "adLeads": 37,
-        "adImpressions": 52613
+        "adSpend": 2220.24,
+        "adClicks": 667,
+        "adLeads": 39,
+        "adImpressions": 53924
       }
     ],
     "spendByWeek": [],
     "campaigns": [
       {
         "name": "KG | New - Plumbing",
-        "spend": 930.18,
-        "clicks": 204,
+        "spend": 956.27,
+        "clicks": 208,
         "leads": 4,
-        "impressions": 23665
+        "impressions": 23873
       },
       {
         "name": "LocalServicesCampaign:SystemGenerated:0005d4e425019745",
@@ -456,22 +456,22 @@
       },
       {
         "name": "KG | 2025 | Plumber Near You",
-        "spend": 286.08,
-        "clicks": 167,
-        "leads": 16,
-        "impressions": 4852
+        "spend": 349.39,
+        "clicks": 177,
+        "leads": 18,
+        "impressions": 4967
       },
       {
         "name": "KG | 2025 | Butler County | PMax | RL 9/11/25",
-        "spend": 266.29,
-        "clicks": 225,
+        "spend": 271.72,
+        "clicks": 227,
         "leads": 4,
-        "impressions": 23706
+        "impressions": 24694
       }
     ],
-    "phoneCalls": 58,
-    "allConversions": 58,
-    "costPerLead": 66.42
+    "phoneCalls": 61,
+    "allConversions": 60,
+    "costPerLead": 67.28
   },
   "localFalcon": {
     "lastScanDate": "6/7/2026 9:11 AM",
@@ -581,8 +581,8 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 4519,
-    "calls": 284,
+    "totalViews": 4526,
+    "calls": 287,
     "callsDelta": null,
     "directions": 281,
     "websiteClicks": 203,
@@ -1829,8 +1829,8 @@
       },
       {
         "date": "2026-12-25",
-        "views": 0,
-        "calls": 0,
+        "views": 7,
+        "calls": 3,
         "directions": 0,
         "websiteClicks": 0
       },
@@ -1843,6 +1843,13 @@
       },
       {
         "date": "2026-12-27",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-28",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -1914,8 +1921,8 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 788,
-        "engagements": 3500
+        "reach": 848,
+        "engagements": 3602
       }
     ],
     "reachByWeek": [],
@@ -1924,7 +1931,7 @@
         "platform": "Facebook",
         "reach": 227,
         "engagements": 163,
-        "followers": 1277
+        "followers": 1278
       }
     ]
   },
@@ -2024,7 +2031,7 @@
         "adClicks": null,
         "adLeads": null,
         "adImpressions": null,
-        "adReach": 788
+        "adReach": 848
       }
     ],
     "metrics": null,
@@ -2359,18 +2366,11 @@
     ],
     "monthlyHistory": [
       {
-        "month": "Nov 2026",
-        "date": "2026-11",
-        "visits": 598,
-        "uniques": 598,
-        "pageviews": 824
-      },
-      {
-        "month": "Oct 2026",
-        "date": "2026-10",
-        "visits": 696,
-        "uniques": 696,
-        "pageviews": 981
+        "month": "Sep 2026",
+        "date": "2026-09",
+        "visits": 664,
+        "uniques": 664,
+        "pageviews": 924
       },
       {
         "month": "Jul 2026",
@@ -2387,11 +2387,18 @@
         "pageviews": 918
       },
       {
-        "month": "Sep 2026",
-        "date": "2026-09",
-        "visits": 664,
-        "uniques": 664,
-        "pageviews": 924
+        "month": "Oct 2026",
+        "date": "2026-10",
+        "visits": 696,
+        "uniques": 696,
+        "pageviews": 981
+      },
+      {
+        "month": "Nov 2026",
+        "date": "2026-11",
+        "visits": 598,
+        "uniques": 598,
+        "pageviews": 824
       }
     ],
     "topPages": [
@@ -2451,34 +2458,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 66,
+        "performance": 68,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       },
       "desktop": {
-        "performance": 91,
+        "performance": 90,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-26",
-        "mobile": {
-          "performance": 47,
-          "accessibility": 93,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 73,
-          "accessibility": 93,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-09-27",
         "mobile": {
@@ -3813,6 +3805,21 @@
           "bestPractices": 100,
           "seo": 92
         }
+      },
+      {
+        "date": "2026-12-28",
+        "mobile": {
+          "performance": 68,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 90,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        }
       }
     ]
   },
@@ -3917,69 +3924,6 @@
         "Configured Local Falcon tracking — 5 keywords active, campaign report linked",
         "Technical SEO baseline audit: 12/12 checks passed, 0 issues flagged"
       ]
-    },
-    {
-      "id": "12384576366",
-      "title": "Sunflower Plumbing — 1",
-      "status": "Done",
-      "date": "2026-06-30",
-      "owner": "Tyler Brickley",
-      "group": "Website Maintenance (Corrie)",
-      "source": "monday"
-    },
-    {
-      "id": "12384603802",
-      "title": "Sunflower Plumbing — 2",
-      "status": "Done",
-      "date": "2026-06-30",
-      "owner": "Tyler Brickley",
-      "group": "Website Maintenance (Corrie)",
-      "source": "monday"
-    },
-    {
-      "id": "12384594402",
-      "title": "Sunflower Plumbing — 3",
-      "status": "Done",
-      "date": "2026-06-30",
-      "owner": "Tyler Brickley",
-      "group": "Website Maintenance (Corrie)",
-      "source": "monday"
-    },
-    {
-      "id": "12384597885",
-      "title": "Sunflower Plumbing — 4)",
-      "status": "Done",
-      "date": "2026-06-30",
-      "owner": "Tyler Brickley",
-      "group": "Website Maintenance (Corrie)",
-      "source": "monday"
-    },
-    {
-      "id": "12384627709",
-      "title": "Sunflower Plumbing — 5)",
-      "status": "Done",
-      "date": "2026-06-30",
-      "owner": "Tyler Brickley",
-      "group": "Website Maintenance (Corrie)",
-      "source": "monday"
-    },
-    {
-      "id": "12384630704",
-      "title": "Sunflower Plumbing — 6)",
-      "status": "Done",
-      "date": "2026-06-30",
-      "owner": "Tyler Brickley",
-      "group": "Website Maintenance (Corrie)",
-      "source": "monday"
-    },
-    {
-      "id": "12384618218",
-      "title": "Sunflower Plumbing — 7)",
-      "status": "Done",
-      "date": "2026-06-30",
-      "owner": "Tyler Brickley",
-      "group": "Website Maintenance (Corrie)",
-      "source": "monday"
     }
   ],
   "monthlyUpdates": [
