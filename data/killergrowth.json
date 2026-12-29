@@ -3,7 +3,7 @@
   "slug": "killergrowth",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-28T17:20:31.549Z",
+  "generatedAt": "2026-12-29T15:29:54.027Z",
   "overview": {
     "sessions": 8,
     "sessionsDelta": 0,
@@ -161,8 +161,8 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 2269.55,
-        "adClicks": 14742,
+        "adSpend": 2358.26,
+        "adClicks": 15405,
         "adLeads": 0
       }
     ],
@@ -259,8 +259,8 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 314,
-        "engagements": 397
+        "reach": 332,
+        "engagements": 465
       }
     ],
     "reachByWeek": [],
@@ -365,11 +365,11 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 2269.55,
-        "adClicks": 14742,
+        "adSpend": 2358.26,
+        "adClicks": 15405,
         "adLeads": 0,
-        "adImpressions": 299967,
-        "adReach": 314
+        "adImpressions": 314782,
+        "adReach": 332
       }
     ],
     "metrics": null,
@@ -721,34 +721,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 98,
-        "accessibility": 91,
+        "performance": 97,
+        "accessibility": 92,
         "bestPractices": 100,
         "seo": 100
       },
       "desktop": {
         "performance": 77,
-        "accessibility": 91,
+        "accessibility": 92,
         "bestPractices": 100,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-27",
-        "mobile": {
-          "performance": 65,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 76,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-09-28",
         "mobile": {
@@ -2083,8 +2068,33 @@
           "bestPractices": 100,
           "seo": 100
         }
+      },
+      {
+        "date": "2026-12-29",
+        "mobile": {
+          "performance": 97,
+          "accessibility": 92,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 77,
+          "accessibility": 92,
+          "bestPractices": 100,
+          "seo": 100
+        }
       }
     ]
   },
-  "workLog": []
+  "workLog": [
+    {
+      "id": "13429750504",
+      "title": "Route \"media@killergrowth.com\" to Samuel as well",
+      "status": "Done",
+      "date": "2026-12-28",
+      "owner": "Tyler Norris",
+      "group": "Completed",
+      "source": "monday"
+    }
+  ]
 }

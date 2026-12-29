@@ -3,7 +3,7 @@
   "slug": "stewardright",
   "logoPath": "../images/clients/stewardright-logo.jpg",
   "period": "November 2026",
-  "generatedAt": "2026-12-28T17:20:49.938Z",
+  "generatedAt": "2026-12-29T15:30:19.653Z",
   "overview": {
     "sessions": 391,
     "sessionsDelta": 0,
@@ -11,7 +11,7 @@
     "leadsDelta": null,
     "rankingsTop10": null,
     "rankingsDelta": null,
-    "gbpViews": 2877,
+    "gbpViews": 2888,
     "gbpViewsDelta": null,
     "adSpend": 607.79,
     "adImpressions": 25624,
@@ -153,7 +153,7 @@
         }
       },
       "gbpCalls": 14,
-      "gbpWebsiteClicks": 103,
+      "gbpWebsiteClicks": 104,
       "gbpDirections": 258,
       "formSubmissionsMonthly": [
         {
@@ -237,8 +237,8 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 536.13,
-        "adClicks": 3393,
+        "adSpend": 560.6,
+        "adClicks": 3615,
         "adLeads": 0
       }
     ],
@@ -263,11 +263,11 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 2877,
+    "totalViews": 2888,
     "calls": 14,
     "callsDelta": null,
     "directions": 258,
-    "websiteClicks": 103,
+    "websiteClicks": 104,
     "directionsDelta": null,
     "viewsOverTime": [
       {
@@ -1518,10 +1518,10 @@
       },
       {
         "date": "2026-12-26",
-        "views": 0,
+        "views": 11,
         "calls": 0,
         "directions": 3,
-        "websiteClicks": 0
+        "websiteClicks": 1
       },
       {
         "date": "2026-12-27",
@@ -1532,6 +1532,13 @@
       },
       {
         "date": "2026-12-28",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-29",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -1603,8 +1610,8 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 73,
-        "engagements": 988
+        "reach": 77,
+        "engagements": 1036
       }
     ],
     "reachByWeek": [],
@@ -1709,11 +1716,11 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 536.13,
-        "adClicks": 3393,
+        "adSpend": 560.6,
+        "adClicks": 3615,
         "adLeads": 0,
-        "adImpressions": 31632,
-        "adReach": 73
+        "adImpressions": 33341,
+        "adReach": 77
       }
     ],
     "metrics": null,
@@ -1999,34 +2006,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 96,
+        "performance": 95,
         "accessibility": 90,
         "bestPractices": 92,
         "seo": 100
       },
       "desktop": {
-        "performance": 98,
+        "performance": 72,
         "accessibility": 90,
         "bestPractices": 92,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-27",
-        "mobile": {
-          "performance": 73,
-          "accessibility": 90,
-          "bestPractices": 92,
-          "seo": 100
-        },
-        "desktop": {
-          "performance": 95,
-          "accessibility": 90,
-          "bestPractices": 92,
-          "seo": 100
-        }
-      },
       {
         "date": "2026-09-28",
         "mobile": {
@@ -3357,6 +3349,21 @@
         },
         "desktop": {
           "performance": 98,
+          "accessibility": 90,
+          "bestPractices": 92,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "mobile": {
+          "performance": 95,
+          "accessibility": 90,
+          "bestPractices": 92,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 72,
           "accessibility": 90,
           "bestPractices": 92,
           "seo": 100
