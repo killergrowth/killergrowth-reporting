@@ -3,7 +3,7 @@
   "slug": "walnut-valley",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-29T15:31:41.925Z",
+  "generatedAt": "2026-12-30T14:47:47.551Z",
   "overview": {
     "sessions": null,
     "sessionsDelta": null,
@@ -609,28 +609,13 @@
         "seo": 100
       },
       "desktop": {
-        "performance": 98,
+        "performance": 99,
         "accessibility": 100,
         "bestPractices": 100,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-27",
-        "mobile": {
-          "performance": 67,
-          "accessibility": 82,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 63,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-09-28",
         "mobile": {
@@ -1965,8 +1950,33 @@
           "bestPractices": 100,
           "seo": 100
         }
+      },
+      {
+        "date": "2026-12-30",
+        "mobile": {
+          "performance": 94,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        }
       }
     ]
   },
-  "workLog": []
+  "workLog": [
+    {
+      "id": "13700194972",
+      "title": "Walnut Valley ad",
+      "status": "Done",
+      "date": "2026-12-29",
+      "owner": "Tyler Norris",
+      "group": "Completed",
+      "source": "monday"
+    }
+  ]
 }

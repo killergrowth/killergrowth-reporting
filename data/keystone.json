@@ -3,7 +3,7 @@
   "slug": "keystone",
   "logoPath": null,
   "period": "November 2026",
-  "generatedAt": "2026-12-29T15:36:03.135Z",
+  "generatedAt": "2026-12-30T14:51:15.007Z",
   "overview": {
     "sessions": 239,
     "sessionsDelta": 0,
@@ -11,7 +11,7 @@
     "leadsDelta": null,
     "rankingsTop10": 0,
     "rankingsDelta": null,
-    "gbpViews": 1840,
+    "gbpViews": 1844,
     "gbpViewsDelta": null,
     "adSpend": null,
     "adImpressions": null,
@@ -887,7 +887,7 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 1840,
+    "totalViews": 1844,
     "calls": 7,
     "callsDelta": null,
     "directions": 274,
@@ -2149,7 +2149,7 @@
       },
       {
         "date": "2026-12-27",
-        "views": 0,
+        "views": 4,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
@@ -2163,6 +2163,13 @@
       },
       {
         "date": "2026-12-29",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2026-12-30",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -2365,34 +2372,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 81,
+        "performance": 80,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       },
       "desktop": {
-        "performance": 90,
+        "performance": 96,
         "accessibility": 93,
         "bestPractices": 100,
         "seo": 92
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-27",
-        "mobile": {
-          "performance": 38,
-          "accessibility": 93,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 52,
-          "accessibility": 93,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-09-28",
         "mobile": {
@@ -3723,6 +3715,21 @@
         },
         "desktop": {
           "performance": 90,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "mobile": {
+          "performance": 80,
+          "accessibility": 93,
+          "bestPractices": 100,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 96,
           "accessibility": 93,
           "bestPractices": 100,
           "seo": 92
