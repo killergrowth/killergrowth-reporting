@@ -2,8 +2,8 @@
   "client": "KillerGrowth",
   "slug": "killergrowth",
   "logoPath": null,
-  "period": "November 2026",
-  "generatedAt": "2026-12-31T14:57:48.993Z",
+  "period": "December 2026",
+  "generatedAt": "2027-01-01T15:27:29.849Z",
   "overview": {
     "sessions": 8,
     "sessionsDelta": 0,
@@ -13,12 +13,12 @@
     "rankingsDelta": null,
     "gbpViews": null,
     "gbpViewsDelta": null,
-    "adSpend": 3218.83,
+    "adSpend": 2624.9,
     "adImpressions": null,
     "adBudget": null,
     "costPerLead": 3218.83,
     "costPerLeadDelta": null,
-    "socialReach": 1434,
+    "socialReach": 2381,
     "socialReachDelta": null,
     "reviewCount": null,
     "avgRating": null
@@ -161,8 +161,14 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 2549.16,
-        "adClicks": 16744,
+        "adSpend": 2624.9,
+        "adClicks": 17325,
+        "adLeads": 0
+      },
+      {
+        "month": "Jan 2027",
+        "adSpend": 25.72,
+        "adClicks": 207,
         "adLeads": 0
       }
     ],
@@ -259,16 +265,21 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 341,
-        "engagements": 498
+        "reach": 347,
+        "engagements": 506
+      },
+      {
+        "month": "Jan 2027",
+        "reach": 0,
+        "engagements": 0
       }
     ],
     "reachByWeek": [],
     "platforms": [
       {
         "platform": "Facebook",
-        "reach": 1434,
-        "engagements": 3510,
+        "reach": 2381,
+        "engagements": 5718,
         "followers": 1133
       }
     ]
@@ -365,20 +376,28 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 2549.16,
-        "adClicks": 16744,
+        "adSpend": 2624.9,
+        "adClicks": 17325,
         "adLeads": 0,
-        "adImpressions": 343962,
-        "adReach": 341
+        "adImpressions": 356578,
+        "adReach": 347
+      },
+      {
+        "month": "Jan 2027",
+        "adSpend": 25.72,
+        "adClicks": 207,
+        "adLeads": 0,
+        "adImpressions": 5193,
+        "adReach": 0
       }
     ],
     "metrics": null,
     "adBreakdown": [],
     "ageGender": [],
-    "adSpend": 3218.83,
-    "adClicks": 16273,
-    "adImpressions": 388719,
-    "adLeads": 1
+    "adSpend": 2624.9,
+    "adClicks": 17325,
+    "adImpressions": 356578,
+    "adLeads": null
   },
   "website": {
     "sessionsOverTime": [
@@ -438,191 +457,188 @@
     },
     "analyticsSource": "fathom",
     "fathomSiteId": "NNTNPDOW",
-    "uniques": 128,
-    "visits": 128,
-    "pageviews": 174,
-    "avgDuration": 219,
-    "bounceRate": 75,
-    "uniquesDelta": -14.7,
-    "visitsDelta": -14.7,
-    "pageviewsDelta": -20.9,
+    "uniques": 80,
+    "visits": 80,
+    "pageviews": 107,
+    "avgDuration": 149,
+    "bounceRate": 81.25,
+    "uniquesDelta": -37.5,
+    "visitsDelta": -37.5,
+    "pageviewsDelta": -38.5,
     "dailyTimeseries": [
       {
-        "date": "2026-11-17",
-        "visits": 6,
-        "uniques": 6,
+        "date": "2026-12-25",
+        "visits": 3,
+        "uniques": 3,
+        "pageviews": 3
+      },
+      {
+        "date": "2026-12-22",
+        "visits": 1,
+        "uniques": 1,
+        "pageviews": 1
+      },
+      {
+        "date": "2026-12-08",
+        "visits": 5,
+        "uniques": 5,
         "pageviews": 7
       },
       {
-        "date": "2026-11-12",
-        "visits": 4,
-        "uniques": 4,
+        "date": "2026-12-10",
+        "visits": 1,
+        "uniques": 1,
+        "pageviews": 1
+      },
+      {
+        "date": "2026-12-17",
+        "visits": 5,
+        "uniques": 5,
+        "pageviews": 7
+      },
+      {
+        "date": "2026-12-01",
+        "visits": 1,
+        "uniques": 1,
+        "pageviews": 1
+      },
+      {
+        "date": "2026-12-19",
+        "visits": 1,
+        "uniques": 1,
+        "pageviews": 1
+      },
+      {
+        "date": "2026-12-06",
+        "visits": 2,
+        "uniques": 2,
+        "pageviews": 3
+      },
+      {
+        "date": "2026-12-07",
+        "visits": 3,
+        "uniques": 3,
+        "pageviews": 3
+      },
+      {
+        "date": "2026-12-18",
+        "visits": 1,
+        "uniques": 1,
+        "pageviews": 1
+      },
+      {
+        "date": "2026-12-16",
+        "visits": 5,
+        "uniques": 5,
+        "pageviews": 10
+      },
+      {
+        "date": "2026-12-24",
+        "visits": 5,
+        "uniques": 5,
         "pageviews": 5
       },
       {
-        "date": "2026-11-19",
-        "visits": 9,
-        "uniques": 9,
-        "pageviews": 15
-      },
-      {
-        "date": "2026-11-21",
-        "visits": 3,
-        "uniques": 3,
-        "pageviews": 3
-      },
-      {
-        "date": "2026-11-07",
-        "visits": 3,
-        "uniques": 3,
-        "pageviews": 3
-      },
-      {
-        "date": "2026-11-02",
-        "visits": 4,
-        "uniques": 4,
-        "pageviews": 4
-      },
-      {
-        "date": "2026-11-09",
-        "visits": 7,
-        "uniques": 7,
-        "pageviews": 13
-      },
-      {
-        "date": "2026-11-24",
-        "visits": 4,
-        "uniques": 4,
-        "pageviews": 4
-      },
-      {
-        "date": "2026-11-11",
-        "visits": 11,
-        "uniques": 11,
-        "pageviews": 17
-      },
-      {
-        "date": "2026-11-27",
+        "date": "2026-12-23",
         "visits": 1,
         "uniques": 1,
         "pageviews": 1
       },
       {
-        "date": "2026-11-01",
+        "date": "2026-12-11",
         "visits": 1,
         "uniques": 1,
-        "pageviews": 1
+        "pageviews": 5
       },
       {
-        "date": "2026-11-04",
-        "visits": 7,
-        "uniques": 7,
-        "pageviews": 8
-      },
-      {
-        "date": "2026-11-29",
+        "date": "2026-12-09",
         "visits": 9,
         "uniques": 9,
         "pageviews": 11
       },
       {
-        "date": "2026-11-22",
-        "visits": 4,
-        "uniques": 4,
+        "date": "2026-12-02",
+        "visits": 3,
+        "uniques": 3,
+        "pageviews": 4
+      },
+      {
+        "date": "2026-12-28",
+        "visits": 6,
+        "uniques": 6,
         "pageviews": 6
       },
       {
-        "date": "2026-11-10",
-        "visits": 3,
-        "uniques": 3,
-        "pageviews": 3
-      },
-      {
-        "date": "2026-11-15",
+        "date": "2026-12-30",
         "visits": 1,
         "uniques": 1,
-        "pageviews": 2
+        "pageviews": 1
       },
       {
-        "date": "2026-11-26",
-        "visits": 3,
-        "uniques": 3,
-        "pageviews": 3
-      },
-      {
-        "date": "2026-11-23",
-        "visits": 10,
-        "uniques": 10,
-        "pageviews": 16
-      },
-      {
-        "date": "2026-11-05",
-        "visits": 3,
-        "uniques": 3,
-        "pageviews": 3
-      },
-      {
-        "date": "2026-11-28",
-        "visits": 5,
-        "uniques": 5,
-        "pageviews": 8
-      },
-      {
-        "date": "2026-11-16",
+        "date": "2026-12-05",
         "visits": 4,
         "uniques": 4,
         "pageviews": 5
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
+        "visits": 3,
+        "uniques": 3,
+        "pageviews": 3
+      },
+      {
+        "date": "2026-12-13",
+        "visits": 2,
+        "uniques": 2,
+        "pageviews": 2
+      },
+      {
+        "date": "2026-12-14",
         "visits": 6,
         "uniques": 6,
-        "pageviews": 7
+        "pageviews": 9
       },
       {
-        "date": "2026-11-18",
-        "visits": 2,
-        "uniques": 2,
-        "pageviews": 2
-      },
-      {
-        "date": "2026-11-13",
-        "visits": 2,
-        "uniques": 2,
-        "pageviews": 2
-      },
-      {
-        "date": "2026-11-06",
-        "visits": 5,
-        "uniques": 5,
-        "pageviews": 8
-      },
-      {
-        "date": "2026-11-20",
-        "visits": 2,
-        "uniques": 2,
-        "pageviews": 7
-      },
-      {
-        "date": "2026-11-08",
-        "visits": 2,
-        "uniques": 2,
-        "pageviews": 2
-      },
-      {
-        "date": "2026-11-25",
+        "date": "2026-12-27",
         "visits": 3,
         "uniques": 3,
         "pageviews": 3
       },
       {
-        "date": "2026-11-03",
-        "visits": 4,
-        "uniques": 4,
-        "pageviews": 5
+        "date": "2026-12-31",
+        "visits": 3,
+        "uniques": 3,
+        "pageviews": 3
+      },
+      {
+        "date": "2026-12-04",
+        "visits": 5,
+        "uniques": 5,
+        "pageviews": 11
       }
     ],
     "monthlyHistory": [
+      {
+        "month": "Sep 2026",
+        "date": "2026-09",
+        "visits": 3388,
+        "uniques": 3388,
+        "pageviews": 4522
+      },
+      {
+        "month": "Dec 2026",
+        "date": "2026-12",
+        "visits": 80,
+        "uniques": 80,
+        "pageviews": 107
+      },
+      {
+        "month": "Aug 2026",
+        "date": "2026-08",
+        "visits": 370,
+        "uniques": 370,
+        "pageviews": 943
+      },
       {
         "month": "Nov 2026",
         "date": "2026-11",
@@ -636,81 +652,60 @@
         "visits": 150,
         "uniques": 150,
         "pageviews": 220
-      },
-      {
-        "month": "Jul 2026",
-        "date": "2026-07",
-        "visits": 16,
-        "uniques": 16,
-        "pageviews": 26
-      },
-      {
-        "month": "Aug 2026",
-        "date": "2026-08",
-        "visits": 370,
-        "uniques": 370,
-        "pageviews": 943
-      },
-      {
-        "month": "Sep 2026",
-        "date": "2026-09",
-        "visits": 3388,
-        "uniques": 3388,
-        "pageviews": 4522
       }
     ],
     "topPages": [
       {
         "path": "/podcast/",
-        "pageviews": 91,
-        "uniques": 76
-      },
-      {
-        "path": "/podcast/ep-54-chase-locke/",
-        "pageviews": 26,
+        "pageviews": 24,
         "uniques": 22
       },
       {
+        "path": "/podcast/ep-54-chase-locke/",
+        "pageviews": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/podcast/ep-13-brad-demo/",
+        "pageviews": 5,
+        "uniques": 5
+      },
+      {
         "path": "/podcast/ep-20-from-viral-videos-to-a-real-brand/",
-        "pageviews": 7,
-        "uniques": 7
-      },
-      {
-        "path": "/podcast/ep-94-dr-greg-joyce/",
-        "pageviews": 4,
+        "pageviews": 5,
         "uniques": 4
       },
       {
-        "path": "/podcast/ep-97-tonya-cogan/",
+        "path": "/blog/",
         "pageviews": 4,
-        "uniques": 4
+        "uniques": 3
       }
     ],
     "referrers": [
       {
-        "source": "Organic",
-        "visits": 68,
-        "uniques": 68
-      },
-      {
         "source": "Direct",
-        "visits": 36,
-        "uniques": 36
+        "visits": 47,
+        "uniques": 47
       },
       {
-        "source": "Paid/campaign",
-        "visits": 11,
-        "uniques": 11
-      },
-      {
-        "source": "Social",
-        "visits": 11,
-        "uniques": 11
+        "source": "Organic",
+        "visits": 26,
+        "uniques": 26
       },
       {
         "source": "AI",
-        "visits": 2,
-        "uniques": 2
+        "visits": 3,
+        "uniques": 3
+      },
+      {
+        "source": "Social",
+        "visits": 3,
+        "uniques": 3
+      },
+      {
+        "source": "Paid/campaign",
+        "visits": 1,
+        "uniques": 1
       }
     ],
     "cfPageViews": null,
@@ -721,34 +716,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 96,
+        "performance": 98,
         "accessibility": 92,
         "bestPractices": 100,
         "seo": 100
       },
       "desktop": {
-        "performance": 77,
+        "performance": 74,
         "accessibility": 92,
         "bestPractices": 100,
         "seo": 100
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-30",
-        "mobile": {
-          "performance": 68,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 72,
-          "accessibility": 91,
-          "bestPractices": 100,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-10-01",
         "mobile": {
@@ -2079,6 +2059,21 @@
         },
         "desktop": {
           "performance": 77,
+          "accessibility": 92,
+          "bestPractices": 100,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "mobile": {
+          "performance": 98,
+          "accessibility": 92,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 74,
           "accessibility": 92,
           "bestPractices": 100,
           "seo": 100

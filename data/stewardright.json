@@ -2,8 +2,8 @@
   "client": "StewardRight",
   "slug": "stewardright",
   "logoPath": "../images/clients/stewardright-logo.jpg",
-  "period": "November 2026",
-  "generatedAt": "2026-12-31T14:58:07.572Z",
+  "period": "December 2026",
+  "generatedAt": "2027-01-01T15:27:49.691Z",
   "overview": {
     "sessions": 391,
     "sessionsDelta": 0,
@@ -11,14 +11,14 @@
     "leadsDelta": null,
     "rankingsTop10": null,
     "rankingsDelta": null,
-    "gbpViews": 2919,
+    "gbpViews": 2473,
     "gbpViewsDelta": null,
-    "adSpend": 607.79,
+    "adSpend": 611.09,
     "adImpressions": 25624,
     "adBudget": null,
     "costPerLead": null,
     "costPerLeadDelta": null,
-    "socialReach": 156,
+    "socialReach": 147,
     "socialReachDelta": 22,
     "reviewCount": 10,
     "avgRating": 4.2
@@ -152,9 +152,9 @@
           "AI Assistant": 1
         }
       },
-      "gbpCalls": 14,
-      "gbpWebsiteClicks": 104,
-      "gbpDirections": 258,
+      "gbpCalls": 11,
+      "gbpWebsiteClicks": 91,
+      "gbpDirections": 207,
       "formSubmissionsMonthly": [
         {
           "month": "Jul 2026",
@@ -237,8 +237,14 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 598.83,
-        "adClicks": 3947,
+        "adSpend": 611.09,
+        "adClicks": 4159,
+        "adLeads": 0
+      },
+      {
+        "month": "Jan 2027",
+        "adSpend": 4.59,
+        "adClicks": 38,
         "adLeads": 0
       }
     ],
@@ -263,230 +269,13 @@
   },
   "gbp": {
     "locationName": "Primary",
-    "totalViews": 2919,
-    "calls": 14,
+    "totalViews": 2473,
+    "calls": 11,
     "callsDelta": null,
-    "directions": 258,
-    "websiteClicks": 104,
+    "directions": 207,
+    "websiteClicks": 91,
     "directionsDelta": null,
     "viewsOverTime": [
-      {
-        "date": "2026-07-01",
-        "views": 11,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 1
-      },
-      {
-        "date": "2026-07-02",
-        "views": 10,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-03",
-        "views": 13,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-04",
-        "views": 2,
-        "calls": 0,
-        "directions": 4,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-05",
-        "views": 15,
-        "calls": 0,
-        "directions": 4,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-06",
-        "views": 28,
-        "calls": 0,
-        "directions": 2,
-        "websiteClicks": 1
-      },
-      {
-        "date": "2026-07-07",
-        "views": 11,
-        "calls": 0,
-        "directions": 2,
-        "websiteClicks": 1
-      },
-      {
-        "date": "2026-07-08",
-        "views": 16,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-09",
-        "views": 9,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 1
-      },
-      {
-        "date": "2026-07-10",
-        "views": 19,
-        "calls": 3,
-        "directions": 9,
-        "websiteClicks": 3
-      },
-      {
-        "date": "2026-07-11",
-        "views": 12,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 2
-      },
-      {
-        "date": "2026-07-12",
-        "views": 2,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-13",
-        "views": 22,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-14",
-        "views": 17,
-        "calls": 0,
-        "directions": 2,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-15",
-        "views": 39,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-16",
-        "views": 7,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-17",
-        "views": 15,
-        "calls": 0,
-        "directions": 2,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-18",
-        "views": 7,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 1
-      },
-      {
-        "date": "2026-07-19",
-        "views": 10,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 1
-      },
-      {
-        "date": "2026-07-20",
-        "views": 18,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 1
-      },
-      {
-        "date": "2026-07-21",
-        "views": 22,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-22",
-        "views": 24,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 2
-      },
-      {
-        "date": "2026-07-23",
-        "views": 19,
-        "calls": 0,
-        "directions": 4,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-24",
-        "views": 15,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-25",
-        "views": 11,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-26",
-        "views": 7,
-        "calls": 0,
-        "directions": 1,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-27",
-        "views": 14,
-        "calls": 0,
-        "directions": 12,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-28",
-        "views": 12,
-        "calls": 0,
-        "directions": 2,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-29",
-        "views": 22,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-30",
-        "views": 21,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 0
-      },
-      {
-        "date": "2026-07-31",
-        "views": 16,
-        "calls": 0,
-        "directions": 0,
-        "websiteClicks": 0
-      },
       {
         "date": "2026-08-01",
         "views": 15,
@@ -1539,10 +1328,10 @@
       },
       {
         "date": "2026-12-29",
-        "views": 0,
+        "views": 20,
         "calls": 0,
         "directions": 0,
-        "websiteClicks": 0
+        "websiteClicks": 1
       },
       {
         "date": "2026-12-30",
@@ -1553,6 +1342,13 @@
       },
       {
         "date": "2026-12-31",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2027-01-01",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -1624,16 +1420,21 @@
       },
       {
         "month": "Dec 2026",
-        "reach": 85,
-        "engagements": 1129
+        "reach": 88,
+        "engagements": 1177
+      },
+      {
+        "month": "Jan 2027",
+        "reach": 0,
+        "engagements": 0
       }
     ],
     "reachByWeek": [],
     "platforms": [
       {
         "platform": "Facebook",
-        "reach": 156,
-        "engagements": 524,
+        "reach": 147,
+        "engagements": 905,
         "followers": 617
       }
     ]
@@ -1730,19 +1531,27 @@
       },
       {
         "month": "Dec 2026",
-        "adSpend": 598.83,
-        "adClicks": 3947,
+        "adSpend": 611.09,
+        "adClicks": 4159,
         "adLeads": 0,
-        "adImpressions": 36046,
-        "adReach": 85
+        "adImpressions": 37244,
+        "adReach": 88
+      },
+      {
+        "month": "Jan 2027",
+        "adSpend": 4.59,
+        "adClicks": 38,
+        "adLeads": 0,
+        "adImpressions": 339,
+        "adReach": 0
       }
     ],
     "metrics": null,
     "adBreakdown": [],
     "ageGender": [],
-    "adSpend": 607.79,
-    "adClicks": 2864,
-    "adImpressions": 41526,
+    "adSpend": 611.09,
+    "adClicks": 4159,
+    "adImpressions": 37244,
     "adLeads": null
   },
   "website": {
@@ -2020,7 +1829,7 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 96,
+        "performance": 94,
         "accessibility": 90,
         "bestPractices": 92,
         "seo": 100
@@ -2033,21 +1842,6 @@
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-30",
-        "mobile": {
-          "performance": 66,
-          "accessibility": 90,
-          "bestPractices": 92,
-          "seo": 100
-        },
-        "desktop": {
-          "performance": 94,
-          "accessibility": 90,
-          "bestPractices": 92,
-          "seo": 100
-        }
-      },
       {
         "date": "2026-10-01",
         "mobile": {
@@ -3372,6 +3166,21 @@
         "date": "2026-12-31",
         "mobile": {
           "performance": 96,
+          "accessibility": 90,
+          "bestPractices": 92,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 99,
+          "accessibility": 90,
+          "bestPractices": 92,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "mobile": {
+          "performance": 94,
           "accessibility": 90,
           "bestPractices": 92,
           "seo": 100
