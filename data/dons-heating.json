@@ -3,7 +3,7 @@
   "slug": "dons-heating",
   "logoPath": null,
   "period": "December 2026",
-  "generatedAt": "2027-01-01T15:28:25.632Z",
+  "generatedAt": "2027-01-02T14:09:33.570Z",
   "overview": {
     "sessions": 792,
     "sessionsDelta": 0,
@@ -11,7 +11,7 @@
     "leadsDelta": null,
     "rankingsTop10": 6,
     "rankingsDelta": null,
-    "gbpViews": 4252,
+    "gbpViews": 4277,
     "gbpViewsDelta": null,
     "adSpend": null,
     "adImpressions": null,
@@ -521,8 +521,8 @@
           "Direct": 1
         }
       },
-      "gbpCalls": 446,
-      "gbpWebsiteClicks": 165,
+      "gbpCalls": 449,
+      "gbpWebsiteClicks": 170,
       "gbpDirections": 206
     }
   },
@@ -726,11 +726,11 @@
   },
   "gbp": {
     "locationName": "El Dorado",
-    "totalViews": 4252,
-    "calls": 446,
+    "totalViews": 4277,
+    "calls": 449,
     "callsDelta": null,
     "directions": 206,
-    "websiteClicks": 165,
+    "websiteClicks": 170,
     "directionsDelta": null,
     "viewsOverTime": [
       {
@@ -1792,10 +1792,10 @@
       },
       {
         "date": "2026-12-30",
-        "views": 0,
-        "calls": 0,
+        "views": 25,
+        "calls": 3,
         "directions": 0,
-        "websiteClicks": 0
+        "websiteClicks": 5
       },
       {
         "date": "2026-12-31",
@@ -1810,6 +1810,13 @@
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
+      },
+      {
+        "date": "2027-01-02",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
       }
     ],
     "totalReviews": 314,
@@ -1818,7 +1825,7 @@
   },
   "gbp2": {
     "locationName": "Emporia",
-    "totalViews": 879,
+    "totalViews": 890,
     "calls": 57,
     "directions": 179,
     "websiteClicks": 35,
@@ -2882,7 +2889,7 @@
       },
       {
         "date": "2026-12-30",
-        "views": 0,
+        "views": 11,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
@@ -2900,6 +2907,13 @@
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
+      },
+      {
+        "date": "2027-01-02",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
       }
     ],
     "totalReviews": 0,
@@ -2907,7 +2921,7 @@
   },
   "gbp3": {
     "locationName": "Hillsboro",
-    "totalViews": 1122,
+    "totalViews": 1127,
     "calls": 64,
     "directions": 178,
     "websiteClicks": 48,
@@ -3971,7 +3985,7 @@
       },
       {
         "date": "2026-12-30",
-        "views": 0,
+        "views": 5,
         "calls": 0,
         "directions": 0,
         "websiteClicks": 0
@@ -3985,6 +3999,13 @@
       },
       {
         "date": "2027-01-01",
+        "views": 0,
+        "calls": 0,
+        "directions": 0,
+        "websiteClicks": 0
+      },
+      {
+        "date": "2027-01-02",
         "views": 0,
         "calls": 0,
         "directions": 0,
@@ -4454,34 +4475,19 @@
     "cfMonthlyHistory": [],
     "psiScores": {
       "mobile": {
-        "performance": 90,
+        "performance": 83,
         "accessibility": 91,
         "bestPractices": 100,
         "seo": 92
       },
       "desktop": {
-        "performance": 99,
+        "performance": 94,
         "accessibility": 91,
         "bestPractices": 100,
         "seo": 92
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-10-01",
-        "mobile": {
-          "performance": 31,
-          "accessibility": 90,
-          "bestPractices": 96,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 66,
-          "accessibility": 90,
-          "bestPractices": 96,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-10-02",
         "mobile": {
@@ -5812,6 +5818,21 @@
         },
         "desktop": {
           "performance": 99,
+          "accessibility": 91,
+          "bestPractices": 100,
+          "seo": 92
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "mobile": {
+          "performance": 83,
+          "accessibility": 91,
+          "bestPractices": 100,
+          "seo": 92
+        },
+        "desktop": {
+          "performance": 94,
           "accessibility": 91,
           "bestPractices": 100,
           "seo": 92

@@ -3,7 +3,7 @@
   "slug": "cogans-woodshop",
   "logoPath": null,
   "period": "December 2026",
-  "generatedAt": "2027-01-01T15:30:49.072Z",
+  "generatedAt": "2027-01-02T14:12:01.205Z",
   "overview": {
     "sessions": null,
     "sessionsDelta": null,
@@ -166,13 +166,6 @@
     ],
     "monthlyHistory": [
       {
-        "month": "Aug 2026",
-        "date": "2026-08",
-        "visits": 32,
-        "uniques": 32,
-        "pageviews": 59
-      },
-      {
         "month": "Sep 2026",
         "date": "2026-09",
         "visits": 15,
@@ -187,18 +180,25 @@
         "pageviews": 30
       },
       {
-        "month": "Nov 2026",
-        "date": "2026-11",
-        "visits": 22,
-        "uniques": 22,
-        "pageviews": 38
-      },
-      {
         "month": "Oct 2026",
         "date": "2026-10",
         "visits": 10,
         "uniques": 10,
         "pageviews": 19
+      },
+      {
+        "month": "Aug 2026",
+        "date": "2026-08",
+        "visits": 32,
+        "uniques": 32,
+        "pageviews": 59
+      },
+      {
+        "month": "Nov 2026",
+        "date": "2026-11",
+        "visits": 22,
+        "uniques": 22,
+        "pageviews": 38
       }
     ],
     "topPages": [
@@ -438,21 +438,6 @@
       }
     },
     "psiHistory": [
-      {
-        "date": "2026-09-30",
-        "mobile": {
-          "performance": 70,
-          "accessibility": 92,
-          "bestPractices": 92,
-          "seo": 92
-        },
-        "desktop": {
-          "performance": 93,
-          "accessibility": 80,
-          "bestPractices": 92,
-          "seo": 92
-        }
-      },
       {
         "date": "2026-10-01",
         "mobile": {
@@ -1775,6 +1760,21 @@
       },
       {
         "date": "2027-01-01",
+        "mobile": {
+          "performance": 92,
+          "accessibility": 92,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        "desktop": {
+          "performance": 100,
+          "accessibility": 80,
+          "bestPractices": 96,
+          "seo": 100
+        }
+      },
+      {
+        "date": "2027-01-02",
         "mobile": {
           "performance": 92,
           "accessibility": 92,
